@@ -1,0 +1,6 @@
+{
+  "name": "A Little Date Invitation",
+  "description": "A sweet, handmade interactive date invitation with playful surprises and date picking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
